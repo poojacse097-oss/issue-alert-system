@@ -1,0 +1,22 @@
+# Core
+python-dotenv
+numpy
+pandas
+
+# Database
+psycopg2-binary
+sqlalchemy
+
+# Embeddings (Local / Free)
+sentence-transformers
+scikit-learn
+
+# Groq LLM
+groq
+
+# Utilities
+tqdm
+requests
+
+# UI
+streamlit
